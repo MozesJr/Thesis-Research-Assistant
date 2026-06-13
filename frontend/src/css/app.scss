@@ -1,0 +1,17 @@
+// Global app styles
+.summary-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.citation-badge {
+  cursor: default;
+}
+
+.markdown-preview {
+  white-space: pre-wrap;
+  font-family: "Courier New", monospace;
+  font-size: 0.85rem;
+}

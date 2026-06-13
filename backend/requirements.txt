@@ -1,0 +1,31 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic==2.9.2
+pydantic-settings==2.5.2
+sqlalchemy==2.0.35
+
+# PDF processing
+PyMuPDF==1.24.10
+pillow==10.4.0
+
+# RAG / embeddings
+chromadb==0.5.5
+sentence-transformers==3.1.1
+langchain==0.3.1
+langchain-community==0.3.1
+langchain-text-splitters==0.3.0
+
+# LLM providers (pluggable)
+openai==1.51.0
+anthropic==0.36.0
+
+# Multimodal (CLIP)
+torch==2.4.1
+transformers==4.45.1
+open-clip-torch==2.26.1
+
+# Utils
+python-dotenv==1.0.1
+httpx==0.27.2
+numpy==1.26.4
